@@ -17,19 +17,19 @@ class UsersTableSeeder extends Seeder
             [
                 'name' => 'Administrador',
                 'email' => 'admin@gmail.com',
-                'password' => bcrypt('Aa1233456'),
+                'password' => bcrypt('Aa123456'),
                 'role' => 'admin'
             ],
             [
                 'name' => 'Normal user',
                 'email' => 'normal@gmail.com',
-                'password' => bcrypt('Aa1233456'),
+                'password' => bcrypt('Aa123456'),
                 'role' => 'normal_user'
             ],
             [
                 'name' => 'Visitor',
                 'email' => 'visitor@gmail.com',
-                'password' => bcrypt('Aa1233456'),
+                'password' => bcrypt('Aa123456'),
                 'role' => 'visitor'
             ],
         ];
