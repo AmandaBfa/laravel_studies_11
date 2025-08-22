@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Post;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Gate;
 use Illuminate\View\View;
 
 class MainController extends Controller
@@ -13,5 +14,24 @@ class MainController extends Controller
         // get all posts and the data of the user who create the post
         $posts = Post::with('user')->get();
         return view('dashboard', ['posts' => $posts]);
+    }
+
+    public function createPost()
+    {
+        // gate
+        if (Gate::denies('post.create')) {
+            abort(403, 'Voçê não tem permissão para criar um post.');
+        }
+
+        echo 'Create Post';
+    }
+
+    public function deletePost()
+    {
+        // gate
+        if (Gate::denies('post.delete')) {
+            abort(403, 'Voçê não tem permissão para eliminar um post.');
+        }
+        echo 'Delete Post';
     }
 }
