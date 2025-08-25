@@ -34,6 +34,10 @@ class MainController extends Controller
         if (Gate::denies('post.delete', $post)) {
             abort(403, 'Voçê não tem permissão para eliminar um post.');
         }
-        echo 'Delete Post';
+
+        // delete the post
+        $post->delete();
+
+        return redirect()->route('dashboard');
     }
 }
