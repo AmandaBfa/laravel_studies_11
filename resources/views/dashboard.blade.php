@@ -30,6 +30,7 @@
             @endcan
         @endempty --}}
 
+        {{-- AS ALTERAÇÕES DE LAYOUT FEITAS PELO CHAT GPT PQ O TAIWILD NÃO ESTA FUNCIONANDO!!!!!!!!!!!!!!! --}}
         @empty($posts->count())
             <div style="max-width: 1120px; margin: 1rem auto 1.5rem auto; padding: 0 2rem; text-align: center;">
 
